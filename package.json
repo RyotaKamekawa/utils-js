@@ -8,7 +8,7 @@
   "type": "module",
   "types": "@types/index.d.ts",
   "scripts": {
-    "build": "rm -rf @types && tsc",
+    "build": "node scripts/build.js && rm -rf @types && tsc",
     "test": "xo && ava"
   },
   "devDependencies": {

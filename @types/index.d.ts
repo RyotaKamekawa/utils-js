@@ -1,13 +1,3 @@
-/**
- * camelケースのテキストをkebabケースに変換
- * @param {string} text
- * @returns {string}
- */
-export function camelToKebab(text: string): string;
-/**
- * kebabケースのテキストをcamelケースに変換
- * @param {string} text
- * @returns {string}
- */
-export function kebabToCamel(text: string): string;
+export * from "./actions/camel-to-kebab.js";
+export * from "./actions/kebab-to-camel.js";
 //# sourceMappingURL=index.d.ts.map

@@ -1,7 +1,7 @@
 {
   "include": [
     "./src/**/*"
-  ],
+, "scripts"  ],
   "exclude": [
     "**/*.spec.js",
     "**/*.test.js"
